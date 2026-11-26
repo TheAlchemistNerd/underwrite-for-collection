@@ -8,6 +8,6 @@ The example connects credit exposure to the research design: a KES 2.5 million l
 
 The goal is to generate repayment evidence, then test whether transaction, CRB and cash-flow information can improve risk assessment and sustainable access to credit. These are proposed planning assumptions, ready for calibration with lender data, not trial results.
 
-Part 1 of *Using Randomised Controlled Trials to Evaluate Marginal Rejected Applicants in Kenyan Digital Credit Underwriting*.
+Part 1 of Using Randomised Controlled Trials to Evaluate Marginal Rejected Applicants in Kenyan Digital Credit Underwriting.
 
 #CreditRisk #DigitalCredit #RCT #Kenya #ResponsibleLending
